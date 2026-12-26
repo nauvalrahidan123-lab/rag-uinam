@@ -165,6 +165,6 @@ python -m py_compile app.py src/*.py scripts/*.py
 # Smoke test cepat (2 in-domain RAG vs Non-RAG + 1 out-of-domain)
 python scripts/smoke_test.py
 
-# Evaluasi otomatis 15 skenario + grafik 300 DPI (tersedia setelah Fase 4)
-python scripts/evaluate.py
+# Evaluasi otomatis 15 skenario + grafik 300 DPI (Fase 4)
+python -m scripts.evaluate
 ```

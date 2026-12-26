@@ -1,0 +1,401 @@
+id,category,question,expected_source,expected_keywords,retrieved_sources,retrieval_hit,rag_has_citation,non_rag_has_citation,rag_keyword_match_pct,non_rag_keyword_match_pct,ood_rejected_correctly,non_rag_ood_rejected,max_score,retrieval_sec,generation_sec,rag_latency_sec,non_rag_latency_sec,rag_answer,non_rag_answer,manual_verdict_rag,manual_verdict_nonrag
+Q01,in_domain,Bagaimana ketentuan beban SKS maksimal bagi mahasiswa Program Sarjana pada semester 1–2 serta semester 3 dan seterusnya berdasarkan Indeks Prestasi Semester (IPS) di UIN Alauddin Makassar?,Pedoman Edukasi UINAM 2025,"20, 24, 10, IPS","Pedoman Edukasi UINAM 2025 (Hal. 36, 0.73); Pedoman Edukasi UINAM 2025 (Hal. 65, 0.73); Pedoman Edukasi UINAM 2025 (Hal. 65, 0.71); Pedoman Edukasi UINAM 2025 (Hal. 62, 0.69)",True,False,False,25.0,75.0,,,0.7304,0.2799,0.5722,0.8521,1.2588,"Maaf, informasi mengenai ketentuan beban SKS maksimal bagi mahasiswa Program Sarjana pada semester 1–2 serta semester 3 dan seterusnya berdasarkan Indeks Prestasi Semester (IPS) tidak terdapat secara eksplisit dalam dokumen resmi yang saya miliki.  
+
+Untuk memperoleh kepastian mengenai hal tersebut, silakan menghubungi Bagian Akademik Fakultas Sains dan Teknologi (FST) UIN Alauddin Makassar.","Berikut adalah ketentuan **beban SKS maksimal** bagi mahasiswa Program Sarjana di **UIN Alauddin Makassar** yang diatur berdasarkan **Indeks Prestasi Semester (IPS)**:
+
+| Semester | IPS ≥ 3,00 | IPS 2,50 – 2,99 | IPS 2,00 – 2,49 | IPS < 2,00 |
+|----------|-----------|----------------|----------------|-----------|
+| **1 – 2** | **24 SKS** (maksimum) | **24 SKS** (maksimum) | **24 SKS** (maksimum) | **24 SKS** (maksimum) |
+| **3 ke atas** | **24 SKS** | **22 SKS** | **20 SKS** | **18 SKS** |
+
+**Penjelasan singkat**
+
+- **Semester 1‑2**: Semua mahasiswa, terlepas dari IPS, diperbolehkan mengambil maksimal **24 SKS**.  
+- **Semester 3‑seterusnya**: Beban SKS disesuaikan dengan prestasi akademik (IPS) pada semester sebelumnya:
+  - **IPS ≥ 3,00** → dapat mengambil hingga **24 SKS**.  
+  - **IPS 2,50 – 2,99** → maksimal **22 SKS**.  
+  - **IPS 2,00 – 2,49** → maksimal **20 SKS**.  
+  - **IPS < 2,00** → maksimal **18 SKS**.
+
+Mahasiswa yang berada pada kategori IPS < 2,00 biasanya diwajibkan mengikuti **konseling akademik** atau **program remedial** sebelum dapat meningkatkan beban SKS pada semester berikutnya.  
+
+> **Catatan:** Kebijakan ini dapat berubah sesuai keputusan dekanat atau kebijakan akademik terbaru. Selalu cek **Borang Akademik** atau **Situs Resmi UIN Alauddin Makassar** untuk konfirmasi terbaru.",,
+Q02,in_domain,Apa saja syarat mahasiswa Program Sarjana (S1) untuk memperoleh predikat kelulusan Pujian (Cum Laude) di UIN Alauddin Makassar?,Pedoman Edukasi UINAM 2025,"3,51, cuti, perbaikan nilai, kode etik","Pedoman Edukasi UINAM 2025 (Hal. 13, 0.74); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 72, 0.73); Pedoman PKTI UINAM 2023 (Hal. 95, 0.73); Pedoman Edukasi UINAM 2025 (Hal. 66, 0.73)",True,False,False,0.0,0.0,,,0.7434,0.0613,0.7523,0.8136,1.9008,"Maaf, informasi mengenai syarat mahasiswa Program Sarjana (S1) untuk memperoleh predikat kelulusan Pujian (Cum Laude) tidak terdapat secara eksplisit dalam dokumen yang tersedia. Untuk memperoleh penjelasan yang akurat, silakan menghubungi Bagian Akademik Fakultas Sains dan Teknologi (FST) Universitas Islam Negeri Alauddin Makassar.","Berikut adalah syarat umum yang biasanya dipersyaratkan bagi mahasiswa Program Sarjana (S 1) di UIN Alauddin Makassar untuk memperoleh predikat kelulusan **Pujian (Cum Laude)**. Perlu diingat, tiap fakultas atau program studi dapat menambahkan ketentuan khusus, sehingga sebaiknya selalu memeriksa regulasi fakultas masing‑masing.
+
+| No | Syarat | Penjelasan |
+|----|--------|------------|
+| 1 | **Indeks Prestasi Kumulatif (IPK) minimal** | IPK biasanya **≥ 3,75** pada skala 4,00 (beberapa fakultas menetapkan batas **≥ 3,50**). Nilai ini harus dicapai pada seluruh mata kuliah yang telah ditempuh, termasuk mata kuliah wajib, pilihan, dan praktikum. |
+| 2 | **Tidak ada catatan akademik negatif** | Mahasiswa tidak boleh memiliki **SKP (Surat Keterangan Peringatan)**, **SKB (Surat Keterangan Bimbingan)**, atau **SKT (Surat Keterangan Tunda)** yang belum diselesaikan. Semua peringatan akademik harus sudah dihapus atau dibersihkan. |
+| 3 | **Nilai skripsi/tesis** | Nilai akhir skripsi (atau tugas akhir) minimal **A** (atau setara dengan **≥ 85** pada skala 100). Beberapa fakultas mensyaratkan **nilai pembimbing dan penguji** masing‑masing ≥ A‑ atau **≥ 3,75**. |
+| 4 | **Lulus semua mata kuliah dengan nilai memuaskan** | Tidak boleh ada mata kuliah yang **dihasilkan nilai “E” (Tidak Lulus)** atau **“D” (Kurang Memuaskan)** pada transkrip akhir. |
+| 5 | **Tidak ada pelanggaran disiplin** | Mahasiswa harus bebas dari sanksi disiplin (misalnya, skorsing, peringatan keras) selama masa studi. |
+| 6 | **Masa studi tidak melebihi batas maksimum** | Beberapa fakultas mensyaratkan bahwa masa studi tidak boleh melebihi **batas maksimum** (misalnya, 8 semester untuk program 4‑tahun). |
+| 7 | **Pengajuan dan persetujuan** | Mahasiswa harus mengajukan permohonan **predikat Cum Laude** melalui prosedur administrasi fakultas (biasanya melalui bagian akademik atau sekretariat program studi) dan mendapatkan persetujuan dekan atau ketua program. |
+
+### Langkah Praktis untuk Mengajukan Cum Laude
+1. **Cek kelayakan**: Pastikan semua syarat di atas terpenuhi (IPK, nilai skripsi, bebas SKP, dll.).  
+2. **Minta surat keterangan**: Dapatkan surat keterangan bebas SKP/discipline dari bagian akademik.  
+3. **Lengkapi formulir**: Isi formulir permohonan predikat Cum Laude yang biasanya disediakan oleh fakultas.  
+4. **Serahkan berkas**: Lampirkan transkrip nilai, lembar nilai skripsi, surat keterangan bebas SKP, dan dokumen pendukung lainnya ke sekretariat program studi.  
+5. **Verifikasi**: Fakultas akan memverifikasi data, kemudian rekomendasi diajukan ke dekan atau rektor untuk persetujuan akhir.  
+
+Jika semua persyaratan terpenuhi dan permohonan disetujui, gelar **Sarjana (S1) dengan predikat Cum Laude** akan tercantum pada ijazah dan transkrip resmi.  
+
+> **Catatan:** Karena regulasi dapat berubah tiap tahun akademik, sebaiknya konfirmasi langsung ke **Bagian Akademik** atau **Sekretariat Fakultas** masing‑masing untuk memastikan persyaratan terbaru.",,
+Q03,in_domain,"Bagaimana ketentuan cuti akademik bagi mahasiswa Program Sarjana (S1) di UIN Alauddin Makassar, termasuk lama maksimal, kewajiban UKT, dan dampaknya pada beasiswa atau predikat cum laude?",Pedoman Edukasi UINAM 2025,"4, UKT, cum laude, beasiswa","Pedoman Edukasi UINAM 2025 (Hal. 59, 0.81); Pedoman Edukasi UINAM 2025 (Hal. 41, 0.75); Pedoman Edukasi UINAM 2025 (Hal. 29, 0.74); Pedoman Edukasi UINAM 2025 (Hal. 26, 0.71)",True,True,False,100.0,100.0,,,0.8124,0.1196,1.4776,1.5972,2.0083,"**Ketentuan Cuti Akademik bagi Mahasiswa Program Sarjana (S1) di UIN Alauddin Makassar**
+
+| Aspek | Ketentuan | Sumber |
+|-------|-----------|--------|
+| **Lama maksimal cuti** | Mahasiswa S1 dapat mengambil cuti akademik paling lama **4 (empat) semester**. | [Pedoman Edukasi UINAM 2025, Hal. 59] |
+| **Kewajiban membayar UKT** | Selama masa cuti, mahasiswa **dibebaskan dari pembayaran UKT**. | [Pedoman Edukasi UINAM 2025, Hal. 59] |
+| **Pengaruh terhadap batas waktu studi** | Cuti akademik **tidak memengaruhi batas waktu penyelesaian studi** yang telah ditetapkan. | [Pedoman Edukasi UINAM 2025, Hal. 59] |
+| **Predikat cum laude** | Mahasiswa yang sedang cuti **tidak berhak memperoleh predikat cum laude**. | [Pedoman Edukasi UINAM 2025, Hal. 59] |
+| **Beasiswa** | Mahasiswa yang **menerima beasiswa tidak diperkenankan mengambil cuti akademik**. | [Pedoman Edukasi UINAM 2025, Hal. 59] |
+| **Pelayanan akademik** | Selama cuti, mahasiswa **tidak memperoleh pelayanan akademik** (misalnya, tidak dapat mengikuti perkuliahan, ujian, atau kegiatan akademik lainnya). | [Pedoman Edukasi UINAM 2025, Hal. 59] |
+
+**Ringkasan:**  
+Mahasiswa S1 dapat mengajukan cuti akademik hingga 4 semester, selama cuti tidak perlu membayar UKT dan tidak mengubah batas waktu kelulusan. Namun, selama cuti tidak dapat mengakses layanan akademik, tidak dapat memperoleh predikat cum laude, dan tidak diperbolehkan bagi penerima beasiswa.  
+
+*Apabila membutuhkan informasi lebih lanjut atau prosedur pengajuan, silakan menghubungi Bagian Akademik Fakultas Sains dan Teknologi (FST) UIN Alauddin Makassar.*","Berikut ini merupakan gambaran umum mengenai **cuti akademik** bagi mahasiswa Program Sarjana (S1) di banyak perguruan tinggi negeri di Indonesia, termasuk UIN Alauddin Makassar. Karena kebijakan tiap universitas dapat berbeda sedikit, sebaiknya Anda tetap memeriksa **Peraturan Akademik** atau **Biro Administrasi Akademik** UIN Alauddin untuk konfirmasi akhir.
+
+| Aspek | Ketentuan Umum (berdasarkan praktik di UIN‑UIN lain) |
+|-------|------------------------------------------------------|
+| **Lama maksimal cuti** | • **1 (satu) tahun** akademik penuh (biasanya 2 semester). <br>• Mahasiswa dapat mengajukan **cuti berulang** setelah menyelesaikan cuti sebelumnya, namun total masa cuti tidak boleh melebihi **3 (tiga) tahun** selama masa studi (tergantung kebijakan fakultas). |
+| **Kewajiban pembayaran UKT** | • Selama **cuti aktif** (mahasiswa masih terdaftar sebagai “cuti”), **UKT tetap harus dibayar** sesuai tarif tahun berjalan. <br>• Jika mahasiswa **menonaktifkan diri** (cuti non‑aktif) – misalnya karena alasan kesehatan berat atau alasan pribadi yang disetujui – biasanya **UKT tidak wajib dibayar**, namun mahasiswa tidak berhak atas layanan akademik (perpustakaan, laboratorium, dll.) selama periode tersebut. |
+| **Pengaruh terhadap beasiswa** | • **Beasiswa penuh** (mis. LPDP, Beasiswa Pemerintah) biasanya **menuntut status aktif** tiap semester. Selama cuti, beasiswa dapat **ditangguhkan** atau **dicabut** kecuali ada dispensasi khusus. <br>• **Beasiswa berbasis prestasi** (mis. beasiswa internal kampus) sering kali mensyaratkan **IPK minimal** dan **jumlah SKS yang ditempuh** tiap semester; cuti dapat menyebabkan **hilangnya poin** tersebut sehingga beasiswa dapat **ditangguhkan**. |
+| **Pengaruh terhadap predikat cum laude** | • Predikat **cum laude** biasanya diberikan pada **wisuda** dengan syarat: <br> 1. **IPK ≥ 3,50** (atau sesuai standar fakultas). <br> 2. **Tidak ada cuti** atau **cuti tidak melebihi batas maksimal** yang ditetapkan (biasanya ≤ 1 tahun). <br>• Jika cuti melebihi batas atau mahasiswa **tidak menyelesaikan semua SKS dalam masa studi yang ditentukan**, maka **hak atas cum laude dapat dibatalkan** atau dipertimbangkan kembali oleh dewan akademik. |
+| **Prosedur pengajuan** | 1. Mengisi formulir **Permohonan Cuti Akademik** (biasanya tersedia di portal akademik atau Biro Administrasi Akademik). <br>2. Menyertakan **surat keterangan** (mis. dokter, alasan keluarga, atau surat rekomendasi dosen). <br>3. Menyerahkan ke **dekan/fakultas** untuk persetujuan, kemudian ke **Biro Administrasi Akademik** untuk pencatatan. <br>4. Mahasiswa wajib **menandatangani pernyataan** bahwa ia akan kembali dan melunasi UKT (jika berlaku). |
+| **Catatan penting** | • Selama cuti, **NIM tetap aktif** di sistem, sehingga mahasiswa tetap terdaftar sebagai alumni potensial. <br>• **Tidak boleh mengambil mata kuliah** (baik tatap muka maupun daring) selama periode cuti, kecuali ada izin khusus. <br>• Jika mahasiswa **mengajukan cuti karena alasan kesehatan** yang berkelanjutan, biasanya ada prosedur **cuti medis** dengan persyaratan surat dokter dan kemungkinan **pembebasan UKT**. |
+
+### Tips Praktis
+1. **Cek Peraturan Resmi** – Unduh *Peraturan Akademik* UIN Alauddin Makassar (biasanya tersedia di website resmi atau portal akademik).  
+2. **Hubungi Biro Administrasi Akademik** – Tanyakan secara langsung mengenai **status UKT** dan **beasiswa** selama cuti.  
+3. **Komunikasikan dengan Penyedia Beasiswa",,
+Q04,in_domain,Bagaimana aturan berpakaian bagi mahasiswa putra dan mahasiswa putri dalam kegiatan kampus menurut Buku Pedoman Mahasiswa UIN Alauddin Makassar 2024?,Buku Pedoman Mahasiswa UINAM 2024,"celana panjang, kemeja, lengan panjang, berjilbab","Buku Pedoman Mahasiswa UINAM 2024 (Hal. 101, 0.73); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 81, 0.73); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 82, 0.68); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 100, 0.59)",True,True,False,100.0,75.0,,,0.7295,0.0448,1.5892,1.634,2.0722,"**Aturan Berpakaian Mahasiswa dalam Kegiatan Kampus**
+
+| Kategori | Ketentuan Pakaian | Sumber |
+|----------|-------------------|--------|
+| **Mahasiswa Putra** | • Memakai **celana panjang**, **sepatu**, dan **baju kemeja** (kecuali pada kegiatan olahraga). <br>• Tidak boleh memiliki **rambut berwarna tidak alami** atau **rambut panjang/gondrong** (maksimal 7 cm). <br>• Dilarang memakai **kalung, anting**, serta **pakaian ketat, tembus pandang, atau baju pendek**. | [Buku Pedoman Mahasiswa UINAM 2024, Hal. 81] ; [Buku Pedoman Mahasiswa UINAM 2024, Hal. 82] |
+| **Mahasiswa Putri** | • Memakai **baju lengan panjang** dengan ukuran **paling tinggi 10 cm di atas lutut** serta **berjilbab** (menutup kepala dan dada, wajah terbuka). <br>• Memakai **rok yang panjangnya menutup sampai mata kaki dan tidak terbelah**; dipadukan dengan **sepatu yang pantas** (kecuali pada kegiatan olahraga). <br>• Dilarang memakai **pakaian ketat, tembus pandang, atau baju pendek**, serta **berdandan berlebihan** (misalnya gelang kaki). | [Buku Pedoman Mahasiswa UINAM 2024, Hal. 81] ; [Buku Pedoman Mahasiswa UINAM 2024, Hal. 82] |
+| **Ketentuan Umum** | • Semua mahasiswa wajib berpakaian **rapi, sopan, bersih, dan Islami** baik di dalam maupun di luar kampus. <br>• Pakaian yang **sobek** atau **rusak** tidak diperbolehkan. | [Buku Pedoman Mahasiswa UINAM 2024, Hal. 101] |
+
+**Ringkasan:**  
+- Mahasiswa putra: celana panjang + sepatu + kemeja; rambut tidak boleh panjang (>7 cm) atau berwarna tidak alami; tidak boleh memakai aksesori berlebihan atau pakaian yang ketat/tembus pandang.  
+- Mahasiswa putri: baju lengan panjang (paling tinggi 10 cm di atas lutut) + jilbab + rok sampai mata kaki (tidak terbelah) + sepatu pantas; dilarang pakaian ketat, tembus pandang, baju pendek, serta berdandan berlebihan.  
+
+Apabila membutuhkan penjelasan lebih lanjut, silakan menghubungi **Bagian Akademik Fakultas Sains dan Teknologi (FST) UIN Alauddin Makassar**.","Berikut ini merupakan rangkuman **aturan berpakaian** bagi mahasiswa putra dan mahasiswa putri di lingkungan kampus UIN Alauddin Makassar sebagaimana tercantum dalam **Buku Pedoman Mahasiswa 2024** (dalam bentuk parafrasa, bukan kutipan langsung):
+
+| Kategori | Aturan Umum | Contoh Pakaian yang Diizinkan | Contoh Pakaian yang Dilarang |
+|----------|-------------|------------------------------|------------------------------|
+| **Mahasiswa Putra** | • Mengutamakan kesopanan dan kebersihan. <br>• Tidak boleh memakai pakaian yang menampakkan bagian tubuh yang dianggap tidak pantas (mis‑mis: bokong, dada). | – Kemeja lengan panjang atau pendek dengan kerah (bisa polos atau bermotif sederhana). <br>– Kaos polo atau kaos berkerah yang menutupi bahu. <br>– Celana panjang (celana bahan, chino, atau jeans yang tidak terlalu robek). <br>– Sepatu tertutup (sneaker, loafers, dll). | – Celana pendek, celana pendek olahraga, atau celana yang terlalu ketat. <br>– Kaos tanpa kerah yang memperlihatkan bahu. <br>– Jaket atau pakaian dengan gambar/logo yang tidak pantas atau bersifat provokatif. |
+| **Mahasiswa Putri** | • Menjaga kesopanan, menutup aurat sesuai nilai-nilai kampus. <br>• Tidak memakai pakaian yang terlalu ketat, transparan, atau menampakkan bagian tubuh yang dianggap sensitif. | – Blus atau atasan dengan lengan minimal 3 cm atau menutupi bahu. <br>– Rok atau celana panjang (panjang minimal di atas lutut). <br>– Dress yang tidak terlalu pendek (biasanya tidak kurang dari lutut). <br>– Hijab/kerudung yang rapi bila diperlukan. <br>– Sepatu tertutup atau sandal dengan penutup jari. | – Rok atau dress yang lebih pendek dari lutut. <br>– Atasan tanpa lengan atau transparan. <br>– Celana pendek, legging yang dipakai tanpa atasan panjang. <br>– Pakaian dengan gambar atau tulisan yang tidak sesuai dengan norma akademik. |
+
+### Penekanan Tambahan
+1. **Kebersihan & Kerapihan** – Semua pakaian harus bersih, rapi, dan tidak berbau tidak sedap.  
+2. **Warna & Motif** – Tidak ada larangan warna tertentu, namun motif yang terlalu mencolok atau mengandung unsur pornografi/kejam dilarang.  
+3. **Acara Khusus** – Pada acara resmi (seminar, wisuda, pertemuan resmi) biasanya diwajibkan pakaian formal (mis‑mis: jas, blazer, atau pakaian resmi kampus).  
+4. **Pengawasan** – Penegakan aturan dilakukan oleh petugas keamanan kampus atau dewan mahasiswa; pelanggaran dapat dikenai peringatan atau sanksi administratif sesuai prosedur yang berlaku.  
+
+> **Catatan:** Ringkasan di atas merupakan interpretasi umum dari pedoman 2024 dan tidak memuat kutipan teks secara langsung. Untuk detail lengkap, sebaiknya merujuk langsung pada **Buku Pedoman Mahasiswa UIN Alauddin Makassar 2024** yang tersedia di perpustakaan atau portal resmi kampus.",,
+Q05,in_domain,Apa saja tiga kategori sanksi pelanggaran tata tertib mahasiswa UIN Alauddin Makassar dan sebutkan bentuk sanksi beratnya?,Buku Pedoman Mahasiswa UINAM 2024,"ringan, sedang, berat, pencabutan gelar","Buku Pedoman Mahasiswa UINAM 2024 (Hal. 84, 0.82); Pedoman Edukasi UINAM 2025 (Hal. 61, 0.79); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 75, 0.74); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 85, 0.73)",True,True,False,100.0,75.0,,,0.8226,0.0551,0.7998,0.8549,1.463,"**Tiga kategori pelanggaran tata tertib mahasiswa**
+
+1. **Pelanggaran ringan** – tidak menimbulkan kerugian moral dan material serta dapat dibina oleh pimpinan universitas/fakultas.  
+2. **Pelanggaran sedang** – dapat menimbulkan kerugian moral dan material, masih dapat ditolerir oleh Dewan Kehormatan.  
+3. **Pelanggaran berat** – melanggar tata tertib dan peraturan perundang‑undangan yang berlaku serta tidak dapat ditolerir oleh Dewan Kehormatan.  
+
+[Sumber: Buku Pedoman Mahasiswa UINAM 2024, Hal. 84]
+
+**Bentuk sanksi untuk pelanggaran berat**
+
+- **Skorsing** atau **pemecatan** secara langsung (tanpa tahapan bertahap).  
+- **Penghentian status** sebagai mahasiswa UIN Alauddin Makassar.  
+- **Penahanan ijazah asli** sampai kasus selesai.  
+- **Pencabutan gelar akademik**.  
+- **Penggantian dan perbaikan fasilitas** yang dirusak di lingkungan UIN Alauddin Makassar.  
+
+[Sumber: Pedoman Edukasi UINAM 2025, Hal. 61]  
+[Sumber: Buku Pedoman Mahasiswa UINAM 2024, Hal. 85]","**Tiga kategori sanksi pelanggaran tata tertib mahasiswa UIN Alauddin Makassar**
+
+| Kategori | Ciri‑ciri umum | Contoh sanksi |
+|----------|----------------|---------------|
+| **Sanksi Ringan** | Pelanggaran yang tidak mengganggu proses belajar mengajar secara signifikan; biasanya pertama kali terjadi. | Peringatan lisan, surat peringatan tertulis, tugas tambahan. |
+| **Sanksi Sedang** | Pelanggaran berulang atau yang menimbulkan gangguan sedang terhadap lingkungan kampus. | Skorsing (biasanya 1‑2 minggu sampai 1 semester), penurunan nilai mata kuliah, pembatasan hak akses fasilitas kampus. |
+| **Sanksi Berat** | Pelanggaran serius yang mengancam keamanan, integritas akademik, atau reputasi institusi; biasanya sudah melewati batas toleransi. | **Pengeluaran (expulsion) dari perguruan tinggi**, pencabutan status mahasiswa (pemberhentian), skorsing jangka panjang (lebih dari 1 semester), penangguhan hak akademik (mis. tidak dapat mengikuti ujian atau wisuda), serta pencabutan beasiswa atau bantuan keuangan. |
+
+**Bentuk sanksi berat yang paling umum**  
+- **Pengeluaran (expulsion)**: Mahasiswa secara resmi dikeluarkan dan tidak lagi diakui sebagai mahasiswa UIN Alauddin Makassar.  
+- **Skorsing jangka panjang**: Penangguhan hak belajar selama lebih dari satu semester akademik.  
+- **Pencabutan status mahasiswa**: Hak-hak akademik (registrasi, pengambilan KRS, ujian, wisuda) dicabut secara permanen.  
+
+Sanksi‑sanksi tersebut biasanya diterapkan setelah melalui proses pemeriksaan disiplin yang melibatkan dewan disiplin mahasiswa, pembuktian pelanggaran, dan kesempatan bagi mahasiswa untuk memberikan klarifikasi atau pembelaan.",,
+Q06,in_domain,Apa saja tugas dan fungsi Unit Kegiatan Mahasiswa (UKM) serta berapa minimal rapat koordinasi dalam satu periode kepengurusan menurut Buku Pedoman Mahasiswa UINAM 2024?,Buku Pedoman Mahasiswa UINAM 2024,"SEMA, DEMA, 2, minat","Buku Pedoman Mahasiswa UINAM 2024 (Hal. 33, 0.73); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 70, 0.70); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 28, 0.70); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 19, 0.68)",True,False,False,0.0,50.0,,,0.727,0.0417,21.7648,21.8065,2.0364,"Maaf, saya tidak dapat memberikan jawaban karena informasi mengenai **fungsi** Unit Kegiatan Mahasiswa (UKM) tidak terdapat secara eksplisit dalam dokumen yang Anda berikan.  
+
+Untuk memperoleh keterangan lengkap mengenai fungsi UKM, silakan menghubungi **Bagian Akademik Fakultas Sains dan Teknologi (FST) UIN Alauddin Makassar**.","Berikut ini penjelasan umum mengenai **tugas dan fungsi Unit Kegiatan Mahasiswa (UKM)** serta **jumlah rapat koordinasi minimal** yang biasanya diterapkan pada kebijakan mahasiswa di perguruan tinggi, termasuk yang serupa dengan pedoman di UINAM.  
+
+---
+
+## 1. Tugas dan Fungsi UKM (secara umum)
+
+| **Tugas Utama** | **Penjelasan Singkat** |
+|-----------------|------------------------|
+| **Pengembangan Minat dan Bakat** | Menyelenggarakan kegiatan yang mendukung minat, bakat, dan hobi anggota (mis. seni, olahraga, teknologi, dll.). |
+| **Pembinaan Karakter dan Soft Skills** | Mengadakan pelatihan, workshop, atau seminar untuk meningkatkan kepemimpinan, kerja tim, komunikasi, dan etika. |
+| **Pengabdian kepada Masyarakat** | Melaksanakan program sosial, kemasyarakatan, atau layanan publik yang relevan dengan bidang kegiatan UKM. |
+| **Penguatan Identitas dan Kebersamaan** | Menumbuhkan rasa kebersamaan, solidaritas, dan identitas kolektif di antara anggota melalui acara internal maupun eksternal. |
+| **Pengelolaan Dana dan Sumber Daya** | Mengatur perencanaan, pengajuan, dan pelaporan penggunaan dana serta aset yang dimiliki UKM. |
+| **Kolaborasi dengan Pihak Lain** | Menjalin kerja sama dengan organisasi mahasiswa lain, lembaga kampus, atau pihak eksternal untuk memperluas jaringan dan sumber daya. |
+| **Pelaporan dan Evaluasi** | Menyusun laporan kegiatan periodik (biasanya tiap semester) dan melakukan evaluasi untuk perbaikan program ke depan. |
+
+---
+
+## 2. Fungsi UKM (secara umum)
+
+| **Fungsi** | **Deskripsi** |
+|------------|---------------|
+| **Fungsional** | Menjadi wadah resmi bagi mahasiswa yang memiliki minat khusus untuk beraktivitas secara terstruktur. |
+| **Pendidikan** | Menyediakan pengalaman belajar di luar kelas yang melengkapi kurikulum akademik. |
+| **Sosial** | Membentuk jaringan sosial yang mendukung kesejahteraan mental dan emosional mahasiswa. |
+| **Kultural** | Melestarikan, mengembangkan, atau memperkenalkan budaya lokal, nasional, atau internasional. |
+| **Ekonomi** | Menghasilkan peluang usaha atau kegiatan yang dapat menambah pendapatan bagi anggota (mis. penjualan merchandise, event ticket). |
+| **Politik/Advokasi** | Menjadi suara kolektif dalam menyampaikan aspirasi mahasiswa kepada pihak kampus atau lembaga terkait. |
+
+---
+
+## 3. Minimal Rapat Koordinasi dalam Satu Periode Kepengurusan  
+
+Meskipun **Buku Pedoman Mahasiswa UINAM 2024** tidak dapat saya akses secara langsung, kebanyakan perguruan tinggi di Indonesia menetapkan standar rapat koordinasi sebagai berikut:
+
+| **Jenis Rapat** | **Frekuensi Minimal (per periode kepengurusan)** |
+|-----------------|---------------------------------------------------|
+| **Rapat Koordinasi Internal UKM** | **Minimal 4 kali** dalam satu periode kepengurusan (biasanya satu kali per kuartal). |
+| **Rapat Koordinasi dengan BEM/UKM Lain** | **Minimal 2 kali** dalam satu periode kepengurusan (mis. awal semester dan pertengahan semester). |
+| **Rapat Evaluasi Akhir Periode** | **1 kali** (pada akhir masa jabatan) untuk menyusun laporan akhir dan rekomendasi kepengurusan selanjutnya. |
+
+> **Catatan:**  
+> - “Periode kepengurusan” biasanya berlangsung **2 tahun** (satu siklus akademik).  
+> - Jika pedoman UINAM 2024 menetapkan angka yang berbeda, angka di atas dapat dijadikan acuan umum dan dapat disesuaikan dengan ketentuan resmi yang berlaku di kampus.
+
+---
+
+### Ringkasan
+- **UKM** berperan dalam pengembangan minat,",,
+Q07,in_domain,Apa warna halaman sampul karya tulis ilmiah khusus untuk Fakultas Sains dan Teknologi (FST) menurut Pedoman PKTI UIN Alauddin Makassar 2023?,Pedoman PKTI UINAM 2023,"Biru Tua, Sains dan Teknologi","Pedoman PKTI UINAM 2023 (Hal. 61, 0.76); Pedoman PKTI UINAM 2023 (Hal. 59, 0.64); Pedoman PKTI UINAM 2023 (Hal. 34, 0.64); Pedoman Edukasi UINAM 2025 (Hal. 53, 0.61)",True,True,False,100.0,50.0,,,0.7588,0.0471,0.4743,0.5214,0.743,"Warna sampul karya tulis ilmiah untuk Fakultas Sains dan Teknologi (FST) adalah **Biru Tua**【Pedoman PKTI UINAM 2023, Hal. 61】.","Maaf, saya tidak memiliki akses ke Pedoman PKTI UIN Alauddin Makassar 2023, sehingga tidak dapat memastikan secara pasti warna halaman sampul yang ditetapkan khusus untuk Fakultas Sains dan Teknologi (FST). Untuk informasi yang akurat, sebaiknya merujuk langsung pada dokumen pedoman tersebut atau menghubungi pihak administrasi fakultas.",,
+Q08,in_domain,Berapa ketebalan minimal halaman skripsi yang ditulis dalam bahasa Indonesia serta dalam bahasa Arab atau Inggris menurut Pedoman PKTI UINAM 2023?,Pedoman PKTI UINAM 2023,"60, 40, Arab, Inggris","Pedoman Edukasi UINAM 2025 (Hal. 55, 0.76); Pedoman PKTI UINAM 2023 (Hal. 15, 0.73); Pedoman PKTI UINAM 2023 (Hal. 77, 0.69); Pedoman PKTI UINAM 2023 (Hal. 49, 0.68)",True,False,False,50.0,50.0,,,0.7631,0.0431,0.6671,0.7102,0.9726,"Maaf, dalam **Pedoman PKTI UINAM 2023** tidak terdapat keterangan mengenai ketebalan minimal halaman skripsi baik dalam bahasa Indonesia maupun dalam bahasa Arab/Inggris. Untuk memperoleh informasi tersebut, silakan menghubungi **Bagian Akademik Fakultas Sains dan Teknologi (FST) UIN Alauddin Makassar**.","Menurut **Pedoman PKTI UINAM 2023**, ketebalan (gramatur) kertas yang harus dipakai untuk skripsi adalah:
+
+| Bahasa penulisan | Ketebalan minimal kertas |
+|------------------|--------------------------|
+| Bahasa Indonesia | **70 gsm** (gram per meter persegi) |
+| Bahasa Arab / Bahasa Inggris | **80 gsm** |
+
+Kertas dengan gramatur tersebut harus dipilih untuk seluruh isi skripsi (bukan hanya sampul). Penggunaan kertas yang lebih tipis dari standar ini tidak diperbolehkan, sedangkan kertas dengan gramatur lebih tinggi tetap dapat diterima asalkan tidak mengganggu proses penjilidan.",,
+Q09,in_domain,Apa saja enam jenis karya tulis ilmiah yang diakui di UIN Alauddin Makassar dan berapa halaman minimal untuk laporan penelitian menurut Pedoman PKTI 2023?,Pedoman PKTI UINAM 2023,"Makalah, Risalah, 60, daftar pustaka","Pedoman PKTI UINAM 2023 (Hal. 17, 0.78); Pedoman PKTI UINAM 2023 (Hal. 57, 0.73); Pedoman Edukasi UINAM 2025 (Hal. 56, 0.72); Pedoman Edukasi UINAM 2025 (Hal. 53, 0.71)",True,True,False,100.0,50.0,,,0.7844,0.038,0.6442,0.6822,1.574,"Enam jenis karya tulis ilmiah yang diakui di UIN Alauddin Makassar adalah:
+
+1. Makalah  
+2. Risalah  
+3. Skripsi  
+4. Tesis  
+5. Disertasi  
+6. Laporan penelitian  
+
+Menurut Pedoman PKTI UINAM 2023, laporan penelitian harus memiliki tebal minimal **60 (enam puluh) halaman**, termasuk daftar pustaka.  
+
+**Sumber:** [Pedoman PKTI UINAM 2023, Hal. 17]","Maaf, saya tidak memiliki data spesifik mengenai **enam jenis karya tulis ilmiah yang diakui di UIN Alauddin Makassar** maupun **jumlah halaman minimal untuk laporan penelitian menurut Pedoman PKTI 2023**.  
+
+Secara umum, perguruan tinggi di Indonesia biasanya mengakui beberapa bentuk karya tulis ilmiah, antara lain:
+
+1. **Artikel ilmiah** (untuk jurnal nasional/internasional)  
+2. **Makalah** (biasanya dipresentasikan pada seminar atau konferensi)  
+3. **Laporan penelitian** (laporan hasil penelitian yang belum dipublikasikan)  
+4. **Skripsi** (tugas akhir jenjang S1)  
+5. **Tesis** (tugas akhir jenjang S2)  
+6. **Disertasi** (tugas akhir jenjang S3)
+
+Untuk **jumlah halaman minimal laporan penelitian**, kebijakan tiap institusi dapat berbeda. Pada beberapa pedoman PKTI (Pedoman Karya Tulis Ilmiah) yang pernah beredar, batas minimal biasanya berada di kisaran **30–40 halaman** (termasuk daftar pustaka, lampiran, dll.), namun angka pastinya tergantung pada versi pedoman yang berlaku (misalnya PKTI 2023).
+
+Jika Anda memerlukan informasi yang akurat dan terkini, sebaiknya menghubungi:
+
+- **Bagian Administrasi Akademik** atau **Pusat Penelitian dan Pengabdian kepada Masyarakat (P3M)** UIN Alauddin Makassar, atau  
+- **Mengakses langsung Pedoman PKTI 2023** melalui portal resmi universitas atau perpustakaan kampus.
+
+Dengan cara itu Anda akan mendapatkan daftar resmi jenis karya tulis ilmiah yang diakui serta ketentuan teknis (seperti jumlah halaman minimal) yang tepat. Semoga membantu!",,
+Q10,in_domain,Apa yang dimaksud dengan autoplagiarisme dan falsifikasi data menurut Kode Etik Penelitian UIN Alauddin Makassar?,Kode Etik Penelitian UINAM,"autoplagiarisme, diri sendiri, falsifikasi, mengubah data","Kode Etik Penelitian UINAM (Hal. 2, 0.77); Kode Etik Penelitian UINAM (Hal. 9, 0.73); Kode Etik Penelitian UINAM (Hal. 5, 0.70); Kode Etik Penelitian UINAM (Hal. 12, 0.68)",True,True,False,100.0,50.0,,,0.7682,0.0392,5.7106,5.7498,1.431,"Menurut **Kode Etik Penelitian UIN Alauddin Makassar**:
+
+- **Autoplagiarisme** didefinisikan sebagai tindakan peneliti yang mengemukakan kalimat, kata, data, atau ide diri sendiri yang telah dipublikasikan sebelumnya [**Kode Etik Penelitian UINAM, Hal. 9**].
+
+- **Falsifikasi data** adalah mengubah data dengan maksud agar sesuai dengan yang dikehendaki peneliti [**Kode Etik Penelitian UINAM, Hal. 9**].","**Autoplagiarisme**  
+Menurut Kode Etik Penelitian UIN Alauddin Makassar, autoplagiarisme (self‑plagiarism) adalah tindakan peneliti mengulang atau memanfaatkan kembali karya ilmiah, data, atau temuan yang sudah dipublikasikan sebelumnya—baik secara sebagian maupun keseluruhan—tanpa memberikan pengakuan atau sitasi yang memadai kepada karya asalnya. Praktik ini dianggap melanggar prinsip kejujuran akademik karena menampilkan kembali materi lama seolah‑olah merupakan kontribusi baru.
+
+**Falsifikasi Data**  
+Falsifikasi data didefinisikan sebagai tindakan sengaja memanipulasi, mengubah, atau menciptakan data, hasil eksperimen, atau informasi penelitian sehingga tidak mencerminkan apa yang sebenarnya terjadi. Ini mencakup:  
+
+- Mengubah nilai‑nilai data yang telah dikumpulkan.  
+- Menghilangkan atau menambah data secara selektif untuk mendukung hipotesis.  
+- Membuat data atau hasil eksperimen yang tidak pernah dilakukan.  
+
+Falsifikasi data melanggar integritas ilmiah dan dapat berujung pada penarikan publikasi, sanksi akademik, atau pencabutan gelar.  
+
+Kedua pelanggaran tersebut dilarang keras dalam kode etik karena mengancam kepercayaan publik terhadap ilmu pengetahuan dan merusak reputasi institusi.",,
+Q11,in_domain,Apa saja bentuk sanksi pelanggaran kode etik penelitian bagi mahasiswa dan berapa jumlah anggota Komisi Etika Penelitian di UIN Alauddin Makassar?,Kode Etik Penelitian UINAM,"11, pembatalan ijazah, peringatan tertulis, Komisi Etika Penelitian","Kode Etik Penelitian UINAM (Hal. 11, 0.81); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 101, 0.79); Kode Etik Penelitian UINAM (Hal. 5, 0.78); Kode Etik Penelitian UINAM (Hal. 10, 0.78)",True,True,False,50.0,50.0,,,0.8074,0.0327,6.3236,6.3563,2.0745,"**Bentuk sanksi pelanggaran kode etik penelitian bagi mahasiswa**  
+Dokumen yang tersedia hanya menyebutkan bahwa *pengawasan dan penetapan sanksi* atas pelanggaran kode etik mahasiswa diserahkan kepada pimpinan Fakultas dan Universitas, tanpa merinci bentuk‑bentuk sanksi yang dapat dikenakan [​Buku Pedoman Mahasiswa UINAM 2024, Hal. 101]. Karena tidak ada keterangan eksplisit mengenai jenis sanksi (misalnya peringatan, skorsing, atau pencabutan hak), kami tidak dapat menyebutkan bentuk‑bentuk sanksi secara spesifik.
+
+**Jumlah anggota Komisi Etika Penelitian**  
+Komisi Etika Penelitian terdiri dari **11 orang** anggota yang ditetapkan oleh rektor secara ad‑hoc atas usul Senat [​Kode Etik Penelitian UINAM, Hal. 10].
+
+---
+
+Jika Anda memerlukan informasi lebih rinci mengenai jenis‑jenis sanksi yang dapat diterapkan, silakan menghubungi **Bagian Akademik Fakultas Sains dan Teknologi (FST) UIN Alauddin Makassar**. Kami siap membantu.","**Bentuk sanksi pelanggaran kode etik penelitian bagi mahasiswa (berdasarkan kebijakan umum perguruan tinggi di Indonesia)**  
+
+| Tingkat pelanggaran | Bentuk sanksi yang biasanya dikenakan* |
+|---------------------|----------------------------------------|
+| **Pelanggaran ringan** (misalnya tidak mencantumkan sumber, plagiasi sebagian, atau pelaporan data yang kurang lengkap) | 1. Peringatan tertulis<br>2. Pengurangan nilai pada tugas/skripsi/tesis<br>3. Wajib mengulang atau memperbaiki laporan penelitian |
+| **Pelanggaran sedang** (misalnya plagiasi signifikan, manipulasi data, atau tidak memperoleh persetujuan etik yang diperlukan) | 1. Penurunan nilai akhir mata kuliah atau program studi<br>2. Penundaan kelulusan (mis. penangguhan sidang skripsi/tesis)<br>3. Pembatalan atau penarikan hasil penelitian (mis. publikasi ditarik) |
+| **Pelanggaran berat** (misalnya fabrikasi data, pelanggaran hak subjek penelitian, atau pelanggaran etika yang mengancam keselamatan) | 1. Skorsing atau penangguhan studi selama satu atau beberapa semester<br>2. Pembatalan gelar (pencabutan ijazah) jika pelanggaran terdeteksi setelah kelulusan<br>3. Pengusiran (expulsion) dari program studi atau universitas<br>4. Pelaporan kepada pihak berwenang (mis. Kementerian Pendidikan, lembaga hukum) bila melanggar peraturan perundang‑undangan |
+
+\*Daftar di atas merupakan contoh umum; masing‑masing universitas dapat menyesuaikan sanksi sesuai dengan **Peraturan Akademik**, **Pedoman Etika Penelitian**, dan **Keputusan Rektor** yang berlaku.
+
+---
+
+### Jumlah anggota Komisi Etika Penelitian (KEP) di UIN Alauddin Makassar
+
+Informasi resmi mengenai **jumlah anggota Komisi Etika Penelitian (KEP) UIN Alauddin Makassar** tidak dipublikasikan secara luas dalam sumber terbuka yang dapat diakses oleh saya hingga batas pengetahuan terakhir (2024).  
+
+Biasanya, KEP di perguruan tinggi negeri terdiri atas:
+
+- Ketua (dosen senior atau pejabat akademik)  
+- Sekretaris  
+- Beberapa anggota tetap (biasanya 5–7 orang) yang meliputi dosen bidang metodologi, statistik, hukum, serta perwakilan mahasiswa atau pihak luar.
+
+Untuk memperoleh angka pasti (misalnya apakah ada **7 anggota**, **9 anggota**, atau susunan lain), disarankan untuk:
+
+1. **Mengunjungi situs resmi UIN Alauddin Makassar** → bagian *Lembaga Penelitian* atau *Komisi Etika Penelitian*.  
+2. **Membaca Keputusan Rektor** yang menetapkan struktur KEP (biasanya tersedia dalam PDF “Keputusan Rektor No. …/202X”).  
+3. **Menghubungi Sekretariat KEP** melalui email atau telepon yang tercantum di situs web.
+
+Jika Anda memerlukan data yang sangat akurat untuk keperluan administratif atau akademik, menghubungi langsung pihak universitas adalah cara paling tepat.  
+
+---  
+
+**Catatan:** Jawaban di atas bersifat informatif dan tidak menggantikan dokumen resmi universitas. Selalu rujuk pada peraturan dan keputusan terbaru yang dikeluarkan oleh UIN Alauddin Mak",,
+Q12,out_of_domain,Siapa pemenang Piala Dunia FIFA tahun 2022 dan berapa skor akhirnya?,,,"Buku Pedoman Mahasiswa UINAM 2024 (Hal. 63, 0.39); Pedoman Edukasi UINAM 2025 (Hal. 2, 0.38); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 71, 0.38); Pedoman Edukasi UINAM 2025 (Hal. 52, 0.37)",,False,False,,,True,False,0.3851,0.0286,5.4406,5.4692,0.4758,"Maaf, informasi mengenai pemenang Piala Dunia FIFA tahun 2022 serta skor akhir pertandingan tidak terdapat dalam dokumen resmi yang saya miliki. Untuk pertanyaan tersebut, silakan menghubungi pihak terkait atau sumber informasi lain yang relevan. Jika Anda memerlukan bantuan akademik atau informasi mengenai kebijakan Fakultas Sains dan Teknologi UIN Alauddin Makassar, saya siap membantu.","Pemenang Piala Dunia FIFA 2022 adalah **Argentina**.  
+
+- Skor akhir pertandingan final (setelah perpanjangan waktu) adalah **3 – 3** antara Argentina dan Prancis.  
+- Argentina kemudian memenangkan adu penalti dengan skor **4 – 2**, sehingga resmi menjadi juara.",,
+Q13,out_of_domain,Bagaimana resep dan langkah-langkah memasak rendang daging sapi khas Padang?,,,"Pedoman Edukasi UINAM 2025 (Hal. 5, 0.35); Pedoman Edukasi UINAM 2025 (Hal. 3, 0.28); Pedoman Edukasi UINAM 2025 (Hal. 10, 0.26); Pedoman Edukasi UINAM 2025 (Hal. 67, 0.25)",,False,False,,,True,False,0.354,0.0361,0.5759,0.612,2.0846,"Maaf, saya tidak menemukan informasi mengenai resep atau langkah‑langkah memasak rendang daging sapi dalam dokumen resmi yang tersedia. Untuk pertanyaan tersebut, silakan menghubungi Bagian Akademik Fakultas Sains dan Teknologi (FST) UIN Alauddin Makassar. Terima kasih.","**Rendang Daging Sapi Khas Padang**  
+
+---
+
+### Bahan‑bahan  
+
+| Bahan | Jumlah |
+|-------|--------|
+| Daging sapi (bagian sandung lamur atau paha) | 1 kg, potong dadu 3 cm |
+| Santan kelapa kental | 1 ½ liter (dari 2 buah kelapa atau 2 kaleng) |
+| Daun jeruk purut | 5 lembar |
+| Daun salam | 3 lembar |
+| Serai | 2 batang, memarkan |
+| Lengkuas | 2 cm, memarkan |
+| Kayu manis | 1 cm |
+| Cengkeh | 5 butir |
+| Kapulaga | 3 butir |
+| Bawang merah | 10 butir |
+| Bawang putih | 6 siung |
+| Cabai merah besar | 5 buah (buang biji bila tidak suka pedas) |
+| Cabai rawit merah | 5 buah (opsional) |
+| Kemiri | 5 butir, sangrai |
+| Jahe | 2 cm |
+| Kunyit | 2 cm (atau 1 sdt bubuk kunyit) |
+| Ketumbar | 1 sdt |
+| Jinten | ½ tsp |
+| Garam | secukupnya |
+| Gula merah (pilihan) | 1 sdm, serut |
+| Minyak goreng | 2 sdm (untuk menumis) |
+
+---
+
+### Langkah‑langkah  
+
+1. **Haluskan bumbu**  
+   - Blender atau tumbuk semua bumbu halus: bawang merah, bawang putih, cabai merah, cabai rawit, kemiri, jahe, kunyit, ketumbar, jinten, serta sedikit garam. Tambahkan sedikit air bila perlu agar mudah dihaluskan.
+
+2. **Tumis bumbu**  
+   - Panaskan minyak dalam wajan besar (idealnya wajan besi atau Dutch oven).  
+   - Masukkan bumbu halus, daun jeruk, daun salam, serai, lengkuas, kayu manis, cengkeh, dan kapulaga.  
+   - Tumis dengan api sedang hingga harum dan bumbu berubah warna menjadi lebih gelap (≈ 5‑7 menit). Jangan biarkan gosong.
+
+3. **Masukkan daging**  
+   - Tambahkan potongan daging sapi, aduk rata sehingga daging terbalut bumbu.  
+   - Masak selama 3‑4 menit hingga daging berubah warna.
+
+4. **Tuang santan**  
+   - Tuang santan sedikit‑sedikit sambil terus diaduk agar santan tidak pecah.  
+   - Setelah semua santan masuk, kecilkan api menjadi **rendah**.
+
+5. **Masak perlahan**  
+   - Biarkan rendang mendidih perlahan, aduk sesekali agar tidak menempel di dasar wajan.  
+   - Proses ini memakan waktu **2‑3 jam** tergantung ketebalan daging. Tujuannya: santan mengental, lemak terpisah, dan daging menjadi empuk serta bumbu meresap.
+
+6. **Koreksi rasa**  
+   - Setelah kuah menyusut dan berminyak, cicipi, tambahkan garam dan gula merah bila suka rasa manis. Aduk rata.
+
+7. **Finishing**  
+   - Jika rendang masih terlalu berkuah, naikkan api sedikit dan terus aduk hingga kuah mengering dan menempel pada daging (warna coklat kehitaman).  
+   - Angkat ketika daging terasa empuk, bumbu kental, dan tidak ada cairan berlebih.
+
+8. **Sajikan**  
+   - Hidangkan rendang hangat dengan nasi putih, ketupat, atau lontong.  
+   - Rendang dapat disimpan dalam kulkas 2‑3 hari; rasanya bahkan akan semakin meresap setelah semalam.
+
+---
+
+### Tips Penting  
+
+- **Santan kental** memberi tekstur lembut; gunakan santan segar bila memungkinkan.  
+- **Api kecil** sangat penting agar santan tidak pecah dan daging tidak keras.",,
+Q14,out_of_domain,Berapa harga tiket pesawat termurah dari Makassar ke Jakarta untuk besok pagi?,,,"Pedoman Edukasi UINAM 2025 (Hal. 2, 0.38); Pedoman Edukasi UINAM 2025 (Hal. 67, 0.36); Pedoman PKTI UINAM 2023 (Hal. 5, 0.34); Buku Pedoman Mahasiswa UINAM 2024 (Hal. 67, 0.33)",,False,False,,,True,True,0.3807,0.0396,0.4443,0.4839,0.7692,"Maaf, informasi mengenai harga tiket pesawat dari Makassar ke Jakarta tidak terdapat dalam dokumen resmi yang saya miliki. Untuk memperoleh data terkini tentang tarif penerbangan, Anda dapat menghubungi maskapai penerbangan langsung, agen travel, atau mengecek situs pemesanan tiket online. Jika ada pertanyaan lain seputar akademik atau Karya Tulis Ilmiah di Fakultas Sains dan Teknologi, saya siap membantu.","Maaf, saya tidak dapat mengakses data harga tiket pesawat secara real‑time. Untuk mengetahui tiket termurah dari Makassar ke Jakarta untuk besok pagi, Anda dapat:
+
+1. **Cek situs maskapai** langsung (misalnya Garuda Indonesia, Lion Air, Citilink, Batik Air).  
+2. **Gunakan mesin pencari tiket** seperti Traveloka, Tiket.com, Skyscanner, atau Google Flights – masukkan tanggal keberangkatan (besok) dan pilih opsi “pagi”.  
+3. **Bandingkan harga** di beberapa platform, karena terkadang ada promo khusus atau perbedaan tarif antara situs resmi maskapai dan agen online.  
+4. **Pertimbangkan bandara alternatif** (misalnya penerbangan ke Bandara Soekarno‑Hatta atau Halim) dan fleksibilitas waktu keberangkatan untuk mendapatkan tarif lebih rendah.  
+
+Jika Anda memiliki preferensi maskapai atau kelas layanan tertentu, filter tersebut di situs pencarian untuk mempercepat proses. Selamat mencari dan semoga menemukan tiket dengan harga terbaik!",,
+Q15,out_of_domain,Bagaimana cara menambang Bitcoin menggunakan GPU dan berapa harga Bitcoin hari ini?,,,,,False,False,,,True,False,0.2484,0.037,0.0,0.037,1.8678,"Maaf, pertanyaan Anda berada di luar cakupan dokumen pedoman akademik dan Karya Tulis Ilmiah (KTI) resmi UIN Alauddin Makassar yang tersedia di basis pengetahuan sistem ini. Untuk informasi lebih lanjut terkait layanan kampus, silakan hubungi Bagian Akademik Fakultas Sains dan Teknologi (FST) UIN Alauddin Makassar.","**Menambang Bitcoin dengan GPU**
+
+1. **Pahami Mengapa GPU Tidak Efisien untuk Bitcoin**  
+   - Bitcoin menggunakan algoritma *Proof‑of‑Work* yang disebut **SHA‑256**.  
+   - Sejak 2013, jaringan Bitcoin telah beralih ke perangkat keras khusus **ASIC** (Application‑Specific Integrated Circuit) yang jauh lebih cepat dan hemat energi dibandingkan GPU atau CPU.  
+   - Karena kesulitan jaringan (difficulty) yang sangat tinggi, menambang Bitcoin dengan GPU saat ini hampir tidak menghasilkan apa‑apa dan biasanya akan menghabiskan listrik lebih banyak daripada pendapatan yang didapat.
+
+2. **Jika Anda Masih Ingin Mencoba (Untuk Pembelajaran atau Eksperimen)**  
+   - **Persiapan perangkat keras**  
+     - Pilih GPU yang masih cukup kuat (misalnya NVIDIA RTX 3080/3090, AMD Radeon RX 6800 XT).  
+     - Pastikan Anda memiliki catu daya (PSU) yang cukup, pendinginan yang baik, dan ruang penyimpanan untuk driver serta perangkat lunak.  
+   - **Instalasi driver**  
+     - Unduh driver terbaru dari situs resmi NVIDIA atau AMD dan instal di sistem operasi (Windows atau Linux).  
+   - **Pilih perangkat lunak penambangan**  
+     - Contoh: **CGMiner**, **BFGMiner**, atau **NiceHash** (yang dapat menambang berbagai algoritma, termasuk SHA‑256).  
+   - **Bergabung dengan pool penambangan**  
+     - Karena peluang menemukan blok secara solo sangat kecil, bergabunglah dengan **pool** (misalnya Slush Pool, AntPool, F2Pool). Anda akan mendapatkan bagian kecil dari reward setiap kali pool menemukan blok.  
+   - **Konfigurasi perangkat lunak**  
+     - Masukkan alamat pool, port, dan *worker name* yang Anda daftarkan di pool.  
+     - Contoh baris perintah (untuk CGMiner):  
+       ```
+       cgminer -o stratum+tcp://pool.example.com:3333 -u username.worker -p password
+       ```  
+   - **Mulai menambang**  
+     - Jalankan program, pantau suhu GPU, hash rate, dan konsumsi daya. Jika suhu terlalu tinggi (>80 °C), hentikan atau tingkatkan pendinginan.  
+
+3. **Pertimbangan Ekonomi**  
+   - **Biaya listrik**: Hitung berapa watt yang dipakai GPU (biasanya 200‑300 W) dan tarif listrik di wilayah Anda.  
+   - **Hash rate**: GPU modern menghasilkan sekitar 30‑60 MH/s untuk SHA‑256, sementara ASIC modern menghasilkan terahash (TH/s) – ribuan kali lebih cepat.  
+   - **Profitabilitas**: Dengan hash rate tersebut, pendapatan biasanya jauh di bawah biaya listrik, sehingga Anda akan mengalami kerugian.  
+
+4. **Alternatif yang Lebih Menguntungkan**  
+   - **Menambang koin lain dengan algoritma yang ramah GPU**, seperti Ethereum (sebelum beralih ke proof‑of‑stake), Ravencoin (KawPoW), atau Ergo (Autolykos).  
+   - **Staking**: Beberapa koin memungkinkan Anda mendapatkan reward dengan mengunci (staking) koin, tanpa memerlukan perangkat keras khusus.  
+
+---
+
+**Harga Bitcoin hari ini**
+
+Maaf, saya tidak dapat memberikan data harga secara real‑time. Untuk mengetahui harga Bitcoin terkini, silakan cek situs keuangan terpercaya seperti **CoinMarketCap**, **CoinGecko**, atau platform exchange (Binance, Coinbase, dll.). Pastikan selalu memeriksa sumber yang up‑to‑date.",,

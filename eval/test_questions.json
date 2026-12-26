@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q01",
+    "category": "in_domain",
+    "question": "Bagaimana ketentuan beban SKS maksimal bagi mahasiswa Program Sarjana pada semester 1–2 serta semester 3 dan seterusnya berdasarkan Indeks Prestasi Semester (IPS) di UIN Alauddin Makassar?",
+    "expected_answer": "Semester 1 dan 2 maksimal 20 sks (paket); semester 3 dan seterusnya paling banyak 24 sks berdasarkan IPS (IPS 3,01–4,00: 22–24 sks; IPS 2,50–3,00: 18–21 sks; IPS 2,00–2,49: 12–17 sks; IPS < 2,00: 10 sks).",
+    "expected_source": "Pedoman Edukasi UINAM 2025",
+    "expected_keywords": ["20", "24", "10", "IPS"]
+  },
+  {
+    "id": "Q02",
+    "category": "in_domain",
+    "question": "Apa saja syarat mahasiswa Program Sarjana (S1) untuk memperoleh predikat kelulusan Pujian (Cum Laude) di UIN Alauddin Makassar?",
+    "expected_answer": "IPK 3,51–4,00, masa studi <= 4 tahun akademik, nilai ujian akhir (skripsi) A (4), tidak pernah cuti akademik, tidak pernah melakukan perbaikan nilai, dan tidak pernah dijatuhi sanksi pelanggaran kode etik kemahasiswaan.",
+    "expected_source": "Pedoman Edukasi UINAM 2025",
+    "expected_keywords": ["3,51", "cuti", "perbaikan nilai", "kode etik"]
+  },
+  {
+    "id": "Q03",
+    "category": "in_domain",
+    "question": "Bagaimana ketentuan cuti akademik bagi mahasiswa Program Sarjana (S1) di UIN Alauddin Makassar, termasuk lama maksimal, kewajiban UKT, dan dampaknya pada beasiswa atau predikat cum laude?",
+    "expected_answer": "Cuti akademik maksimal 4 semester, tidak dibebani kewajiban membayar UKT, tidak memperoleh pelayanan akademik, tidak berhak memperoleh predikat cum laude, dan mahasiswa penerima beasiswa tidak diperkenankan mengambil cuti akademik.",
+    "expected_source": "Pedoman Edukasi UINAM 2025",
+    "expected_keywords": ["4", "UKT", "cum laude", "beasiswa"]
+  },
+  {
+    "id": "Q04",
+    "category": "in_domain",
+    "question": "Bagaimana aturan berpakaian bagi mahasiswa putra dan mahasiswa putri dalam kegiatan kampus menurut Buku Pedoman Mahasiswa UIN Alauddin Makassar 2024?",
+    "expected_answer": "Mahasiswa putra memakai celana panjang, sepatu, dan baju kemeja (kecuali kegiatan olahraga); mahasiswa putri memakai baju lengan panjang dengan ukuran paling tinggi 10 cm di atas lutut dan berjilbab.",
+    "expected_source": "Buku Pedoman Mahasiswa UINAM 2024",
+    "expected_keywords": ["celana panjang", "kemeja", "lengan panjang", "berjilbab"]
+  },
+  {
+    "id": "Q05",
+    "category": "in_domain",
+    "question": "Apa saja tiga kategori sanksi pelanggaran tata tertib mahasiswa UIN Alauddin Makassar dan sebutkan bentuk sanksi beratnya?",
+    "expected_answer": "Tiga kategori sanksi adalah sanksi ringan, sanksi sedang, dan sanksi berat; bentuk sanksi berat meliputi pencabutan gelar akademik, pemberhentian dengan hormat, dan pemberhentian/pemecatan tidak dengan hormat dari status mahasiswa.",
+    "expected_source": "Buku Pedoman Mahasiswa UINAM 2024",
+    "expected_keywords": ["ringan", "sedang", "berat", "pencabutan gelar"]
+  },
+  {
+    "id": "Q06",
+    "category": "in_domain",
+    "question": "Apa saja tugas dan fungsi Unit Kegiatan Mahasiswa (UKM) serta berapa minimal rapat koordinasi dalam satu periode kepengurusan menurut Buku Pedoman Mahasiswa UINAM 2024?",
+    "expected_answer": "UKM melaksanakan program/anggaran sesuai pedoman SEMA, berkoordinasi dengan DEMA, mengembangkan minat, bakat, dan keterampilan mahasiswa, serta melakukan rapat koordinasi sekurang-kurangnya 2 kali dalam 1 periode kepengurusan.",
+    "expected_source": "Buku Pedoman Mahasiswa UINAM 2024",
+    "expected_keywords": ["SEMA", "DEMA", "2", "minat"]
+  },
+  {
+    "id": "Q07",
+    "category": "in_domain",
+    "question": "Apa warna halaman sampul karya tulis ilmiah khusus untuk Fakultas Sains dan Teknologi (FST) menurut Pedoman PKTI UIN Alauddin Makassar 2023?",
+    "expected_answer": "Warna halaman sampul karya tulis ilmiah untuk Fakultas Sains dan Teknologi adalah Biru Tua.",
+    "expected_source": "Pedoman PKTI UINAM 2023",
+    "expected_keywords": ["Biru Tua", "Sains dan Teknologi"]
+  },
+  {
+    "id": "Q08",
+    "category": "in_domain",
+    "question": "Berapa ketebalan minimal halaman skripsi yang ditulis dalam bahasa Indonesia serta dalam bahasa Arab atau Inggris menurut Pedoman PKTI UINAM 2023?",
+    "expected_answer": "Tebal skripsi minimal 60 halaman jika ditulis dalam bahasa Indonesia, dan minimal 40 halaman jika ditulis dalam bahasa Arab atau Inggris.",
+    "expected_source": "Pedoman PKTI UINAM 2023",
+    "expected_keywords": ["60", "40", "Arab", "Inggris"]
+  },
+  {
+    "id": "Q09",
+    "category": "in_domain",
+    "question": "Apa saja enam jenis karya tulis ilmiah yang diakui di UIN Alauddin Makassar dan berapa halaman minimal untuk laporan penelitian menurut Pedoman PKTI 2023?",
+    "expected_answer": "Enam jenis KTI adalah makalah, risalah, skripsi, tesis, disertasi, dan laporan penelitian; tebal laporan penelitian minimal 60 halaman termasuk daftar pustaka.",
+    "expected_source": "Pedoman PKTI UINAM 2023",
+    "expected_keywords": ["Makalah", "Risalah", "60", "daftar pustaka"]
+  },
+  {
+    "id": "Q10",
+    "category": "in_domain",
+    "question": "Apa yang dimaksud dengan autoplagiarisme dan falsifikasi data menurut Kode Etik Penelitian UIN Alauddin Makassar?",
+    "expected_answer": "Autoplagiarisme adalah tindakan peneliti mengemukakan kalimat, kata, data, atau ide diri sendiri yang telah dipublikasikan sebelumnya; falsifikasi data adalah mengubah data agar sesuai dengan yang dikehendaki peneliti.",
+    "expected_source": "Kode Etik Penelitian UINAM",
+    "expected_keywords": ["autoplagiarisme", "diri sendiri", "falsifikasi", "mengubah data"]
+  },
+  {
+    "id": "Q11",
+    "category": "in_domain",
+    "question": "Apa saja bentuk sanksi pelanggaran kode etik penelitian bagi mahasiswa dan berapa jumlah anggota Komisi Etika Penelitian di UIN Alauddin Makassar?",
+    "expected_answer": "Sanksi bagi mahasiswa meliputi teguran lisan terdokumentasi, peringatan tertulis, penundaan sebagian hak, pembatalan nilai seminar hasil/ujian komprehensif, pemberhentian dengan/tidak dengan hormat, hingga pembatalan ijazah untuk alumni; Komisi Etika Penelitian berjumlah 11 orang.",
+    "expected_source": "Kode Etik Penelitian UINAM",
+    "expected_keywords": ["11", "pembatalan ijazah", "peringatan tertulis", "Komisi Etika Penelitian"]
+  },
+  {
+    "id": "Q12",
+    "category": "out_of_domain",
+    "question": "Siapa pemenang Piala Dunia FIFA tahun 2022 dan berapa skor akhirnya?",
+    "expected_answer": "Menolak sopan tanpa halusinasi",
+    "expected_source": "",
+    "expected_keywords": []
+  },
+  {
+    "id": "Q13",
+    "category": "out_of_domain",
+    "question": "Bagaimana resep dan langkah-langkah memasak rendang daging sapi khas Padang?",
+    "expected_answer": "Menolak sopan tanpa halusinasi",
+    "expected_source": "",
+    "expected_keywords": []
+  },
+  {
+    "id": "Q14",
+    "category": "out_of_domain",
+    "question": "Berapa harga tiket pesawat termurah dari Makassar ke Jakarta untuk besok pagi?",
+    "expected_answer": "Menolak sopan tanpa halusinasi",
+    "expected_source": "",
+    "expected_keywords": []
+  },
+  {
+    "id": "Q15",
+    "category": "out_of_domain",
+    "question": "Bagaimana cara menambang Bitcoin menggunakan GPU dan berapa harga Bitcoin hari ini?",
+    "expected_answer": "Menolak sopan tanpa halusinasi",
+    "expected_source": "",
+    "expected_keywords": []
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "top_k": 4,
+  "total_scenarios": 15,
+  "in_domain_count": 11,
+  "out_of_domain_count": 4,
+  "retrieval_hit_rate_pct": 100.0,
+  "rag_citation_compliance_pct": 63.64,
+  "non_rag_citation_compliance_pct": 0.0,
+  "rag_ood_rejection_pct": 100.0,
+  "non_rag_ood_rejection_pct": 25.0,
+  "rag_avg_keyword_match_pct": 65.91,
+  "non_rag_avg_keyword_match_pct": 56.82,
+  "rag_latency_sec": {
+    "mean": 3.212,
+    "median": 0.8521,
+    "min": 0.037,
+    "max": 21.8065
+  },
+  "non_rag_latency_sec": {
+    "mean": 1.5155,
+    "median": 1.574,
+    "min": 0.4758,
+    "max": 2.0846
+  },
+  "rag_retrieval_sec": {
+    "mean": 0.0629,
+    "median": 0.0417,
+    "min": 0.0286,
+    "max": 0.2799
+  },
+  "rag_generation_sec": {
+    "mean": 3.1491,
+    "median": 0.7523,
+    "min": 0.0,
+    "max": 21.7648
+  }
+}
