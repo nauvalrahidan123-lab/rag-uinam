@@ -5,8 +5,10 @@ from __future__ import annotations
 from pathlib import Path
 
 # LLM Configuration (Groq API)
-GROQ_MODEL: str = "llama-3.3-70b-versatile"
-FALLBACK_GROQ_MODEL: str = "llama-3.1-8b-instant"
+# Note: Updated from retired llama-3.3-70b-versatile / llama-3.1-8b-instant
+# to active Groq catalog models verified via GET /openai/v1/models.
+GROQ_MODEL: str = "openai/gpt-oss-120b"
+FALLBACK_GROQ_MODEL: str = "openai/gpt-oss-20b"
 
 # Embedding Configuration (Local CPU-only Sentence Transformers)
 EMBEDDING_MODEL: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"

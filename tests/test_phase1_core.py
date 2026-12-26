@@ -142,8 +142,8 @@ def test_sqlite_patch_handles_missing_pysqlite3_gracefully(
 def test_config_exposes_prd_values_and_document_labels() -> None:
     import src.config as config
 
-    assert config.GROQ_MODEL == "llama-3.3-70b-versatile"
-    assert config.FALLBACK_GROQ_MODEL == "llama-3.1-8b-instant"
+    assert config.GROQ_MODEL == "openai/gpt-oss-120b"
+    assert config.FALLBACK_GROQ_MODEL == "openai/gpt-oss-20b"
     assert (
         config.EMBEDDING_MODEL
         == "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"

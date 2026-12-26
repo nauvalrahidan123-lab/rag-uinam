@@ -161,7 +161,7 @@ def test_rag_in_domain_returns_grounded_answer_sources_and_timing() -> None:
     assert res["latency_sec"] == pytest.approx(
         res["retrieval_sec"] + res["generation_sec"], abs=1e-3
     )
-    assert created_models == ["llama-3.3-70b-versatile"]
+    assert created_models == ["openai/gpt-oss-120b"]
 
 
 def test_non_rag_mode_skips_retrieval_and_uses_selected_model() -> None:
@@ -184,7 +184,7 @@ def test_non_rag_mode_skips_retrieval_and_uses_selected_model() -> None:
     res = pipeline.query(
         "Apa itu skripsi?",
         use_rag=False,
-        model_name="llama-3.1-8b-instant",
+        model_name="openai/gpt-oss-20b",
     )
     assert res["error"] is None
     assert res["mode"] == "Non-RAG"
@@ -194,7 +194,7 @@ def test_non_rag_mode_skips_retrieval_and_uses_selected_model() -> None:
     assert res["is_out_of_domain"] is False
     assert res["answer"] == "Jawaban baseline Non-RAG."
     assert vs.calls == []
-    assert created_models == ["llama-3.1-8b-instant"]
+    assert created_models == ["openai/gpt-oss-20b"]
 
 
 def test_groq_429_retries_with_exponential_backoff_5_15_30() -> None:
